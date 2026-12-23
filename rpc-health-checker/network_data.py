@@ -154,15 +154,6 @@ NETWORK_DATA = [
         }
     },
     {
-        "chain": "zksync",
-        "network": "sepolia",
-        "chainId": 300,
-        "providers": {
-            INFURA: "https://zksync-sepolia.infura.io/v3/",
-            ALCHEMY: "https://zksync-sepolia.g.alchemy.com/v2/"
-        }
-    },
-    {
         "chain": "mantle",
         "network": "mainnet",
         "chainId": 5000,
