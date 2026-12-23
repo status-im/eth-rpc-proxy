@@ -154,6 +154,14 @@ NETWORK_DATA = [
         }
     },
     {
+        "chain": "zksync",
+        "network": "testnet",
+        "chainId": 312,
+        "providers": {
+            ALCHEMY: "https://zksync-testnet.g.alchemy.com/v2/"
+        }
+    },
+    {
         "chain": "mantle",
         "network": "mainnet",
         "chainId": 5000,
